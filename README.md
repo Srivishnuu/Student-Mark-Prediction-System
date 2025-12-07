@@ -1,8 +1,5 @@
 # Student-Mark-Prediction-System
-
-## ✅ What is this
-
-This project is a Student Mark Prediction System: a tool that predicts a student’s marks (grades / scores) based on input data. It uses a predictive model (machine learning / statistical) to estimate expected marks for a student. which can help students, teachers or institutions make data-driven predictions on likely performance.
+This project is a Student Mark Prediction System: a tool that predicts a student’s marks (grades / scores) based on input data. It uses a predictive model (machine learning / statistical) to estimate expected marks for a student. which can help students, teachers or institutions make data-driven predictions on likely performance
 
 ## 🔎 Why this project matters
 
